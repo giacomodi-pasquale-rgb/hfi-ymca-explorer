@@ -72,3 +72,27 @@ Open `http://localhost:8000`. The static site also works by opening `index.html`
 ## Before formal research or operational use
 
 Confirm active inventory, program eligibility, the internal classification definitions, authoritative coordinates and source-use permissions with YMCA. Compare coordinate/inventory scenarios, validate walking/transit access, align years, assess spatial autocorrelation and confounding, and conduct population/boundary/threshold sensitivity checks. Do not add YMCA presence to HFI and then interpret the mechanically altered score as evidence of an effect.
+
+## Version 0.3 — official NMTC geography
+
+Added the CDFI Fund's [September 2026 workbook](https://www.cdfifund.gov/system/files/2026-09/NMTC_LIC_Eligibility_Dataset_9_3_2026.xlsx), sheet `2016-2020`, using 2020 tract GEOIDs and 2016–2020 ACS data. The source notes state that September 2026 involved formatting, not eligibility changes. The official `LIC`, severe-distress, and deep-distress flags are preserved unchanged. No eligibility is inferred from HFI's household income or poverty fields.
+
+All 2,229 HFI IDs match. The official NYC dataset has 2,327 tracts; 98 absent from HFI are outside the map and never coded as zero HFI or low need. The exact-ID join verifies identifier compatibility, not complete geometry-vintage or address-level eligibility. No spatial interpolation or family-income imputation is performed. Confirm boundaries and use CIMS/project review before operational decisions.
+
+Within the mapped HFI subset: 1,194 tracts have the official LIC flag, 806 the severe-distress flag, and 338 the deep-distress flag. Flags overlap. There are 113 tracts meeting both LIC eligibility and the existing high-HFI/>2 km YMCA proximity screen, including 31 in Brooklyn. These are exploratory overlap counts, not a list of qualifying investments or recommended sites.
+
+The map adds an NMTC view and a filter by official flags. Display categories apply deep, severe, other LIC, then non-LIC precedence; filters operate on original flags. Project qualification, transaction structure and financing availability require CDE/qualified financing review. No individual, organization, or project eligibility decision is made here.
+
+Additional public files:
+
+- `data/nmtc_nyc_official.csv`: all 2,327 official NYC records, not just matched tracts.
+- `data/nmtc_source_metadata.json`: original headers, notes, source URL and workbook SHA-256. Column F stores a ratio despite percent wording in the heading; eligibility flags are not recalculated from this value.
+- Derived CSV now includes unchanged official flags; `summary.json` includes mapped overlap counts.
+
+To regenerate the official NYC extract, download the linked workbook locally and run:
+
+```sh
+python3 scripts/import_nmtc.py /path/to/NMTC_LIC_Eligibility_Dataset_9_3_2026.xlsx
+python3 scripts/build.py
+python3 scripts/check.py
+```

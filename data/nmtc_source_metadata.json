@@ -1,0 +1,132 @@
+{
+  "source_url": "https://www.cdfifund.gov/system/files/2026-09/NMTC_LIC_Eligibility_Dataset_9_3_2026.xlsx",
+  "source_index": "https://www.cdfifund.gov/documents/geographic-reports/",
+  "retrieved": "2026-11-30",
+  "workbook_sha256": "e99f511479320419873579fc9c08dbd2fcac855ffa6c2881b784a0ebd81d2ae0",
+  "sheet": "2016-2020",
+  "official_geography": "2020 census tracts",
+  "acs_period": "2016-2020",
+  "release_note": "September 2026 reformat; workbook notes say no eligibility changes",
+  "nyc_rows": 2327,
+  "data_dictionary": {
+    "GEOID": "2020 Census Tract Number FIPS code. GEOID",
+    "metro_designation": "OMB Metro/Non-metro Designation, March 2020 (OMB Bulletin No. 20-01)",
+    "lic_eligible": "Does Census Tract Qualify For NMTC Low-Income Community (LIC) on Poverty or Income Criteria or High Migration Rural Census Tract?",
+    "poverty_percent": "Census Tract Poverty Rate % (2016-2020 ACS)",
+    "poverty_qualifier": "Does Census Tract Qualify on Poverty Criteria>=20%?",
+    "benchmarked_family_income_ratio": "Census Tract Percent of Benchmarked Median Family Income (%) 2016-2020 ACS",
+    "income_qualifier": "Does Census Tract Qualify on Median Family Income Criteria<=80%?",
+    "unemployment_percent": "Census Tract Unemployment Rate (%) 2016-2020",
+    "county_fips": "County Code",
+    "state": "State Name",
+    "county": "County Name",
+    "unemployment_national_ratio": "Census Tract Unemployment to National Unemployment Ratio ",
+    "poverty_universe_population": "Population for whom poverty status is determined 2016-2020 ACS",
+    "high_migration_rural_deep": "High Migration Rural County Census Tract for Deep Distress",
+    "severe_distress": "Severe Distress (Poverty>30%;MFI<=60%; OR Unemployment>=1.5)",
+    "deep_distress": "Deep Distress (Poverty>40%;MFI<=40%; OR Unemployment>=2.5)"
+  },
+  "notes": [
+    {
+      "A": "In September 2026, the dataset was reformatted to include High-Migration Rural Census Tracts below 85% Median Family Income under COLUMN C. Only formatting changes were made. No eligibility changes were made.",
+      "B": ""
+    },
+    {
+      "A": "The New Markets Tax Credit (NMTC) Program supports activities in eligible Low-Income Communities (LICs), which are defined by statute as population census tracts with a poverty rate of 20 percent or greater or a median family income (MFI) at or below 80 percent of the applicable area median family income (26 USC \u00a745D(e)): \u2018\u2018(1) IN GENERAL.\u2014The term \u2018low-income community\u2019 means any population census tract if\u2014 \u2018\u2018(A) the poverty rate for such tract is at least 20 percent, or \u2018\u2018(B)(i) in the case of a tract not located within a metropolitan area,  the median family income for such tract does not exceed 80 percent of statewide median family income, or \u2018\u2018(ii) in the case of a tract located within a metropolitan area, the median family income for such tract does not exceed 80 percent of the greater of statewide median family income or the metropolitan area median family income. Subparagraph (B) shall be applied using possessionwide median family income in the case of census tracts located within a possession of the United States.\u201d Source: http://cdfifund.gov/docs/2000_nmtc_statute.pdf"
+    },
+    {
+      "A": "Methodology. Census tracts are eligible for the NMTC program if they meet any of the following criteria. First, tracts are eligible if they have a poverty rate equal to or greater than 20%; or if the tract\u2019s median family income in non-metropolitan tracts is equal to or less than 80% of the state median income; or tracts are eligible if the tract\u2019s median family income in metropolitan tracts is equal to or less than 80% of the maximum median income of state or CBSA median income."
+    },
+    {
+      "A": "N/A in data cells indicates that either no sample observations or too few sample observations were available to compute an estimate, or a ratio of medians cannot be calculated because one or both of the median estimates falls in the lowest interval or upper interval of an open-ended distribution. "
+    },
+    {
+      "A": ""
+    },
+    {
+      "A": "The following is a list of variables in this dataset based on 2016-2020 ACS data",
+      "B": ""
+    },
+    {
+      "A": "Variable Name",
+      "B": "Variable Description and Source"
+    },
+    {
+      "A": "Column A. 2020 Census Tract Number FIPS code",
+      "B": "The Census Tract number is comprised of 11 digits, including a leading zero for states 01 through 09. The first two digits represent the state code. The next three digits represent the county code. And the remaining six digits represent the Census Tract code. "
+    },
+    {
+      "A": "Column B. OMB Metro/Non-metro Designation, March 2020 (OMB Bulletin No. 20-01)",
+      "B": "OMB Metro/Non-metro Designation, March 2020 (OMB Bulletin No. 20-01)"
+    },
+    {
+      "A": "Column C. Does Census Tract Qualify For NMTC Low-Income Community (LIC) on Poverty or Income Criteria or Rural High Migration Census Tract?",
+      "B": "Does census tract qualify on poverty >=20% or Median Family Income below 80% of area MFI or as a rural high migration tract"
+    },
+    {
+      "A": "Column D. Census Tract Poverty Rate % (2016-2020 ACS)",
+      "B": "2016-2020 American Community Survey (ACS), Variable S1701: census tract poverty rate. http://data.census.gov"
+    },
+    {
+      "A": "Column E. Does Census Tract Qualify on Poverty Criteria>=20%?",
+      "B": "Yes or No if census tract poverty rate is >=20%"
+    },
+    {
+      "A": "Column F. Census Tract Percent of Benchmarked Median Family Income (%) 2016-2020 ACS",
+      "B": "Median Family Income % is computed as follows: in the case of a tract not located within a metropolitan area,  the median family income for such tract does not exceed 80 percent of statewide median family income, or (ii) in the case of a tract located within a metropolitan area, the median family income for such tract does not exceed 80 percent of the greater of statewide median family income or the metropolitan area median family income."
+    },
+    {
+      "A": "Column G. Does Census Tract Qualify on Median Family Income Criteria<=80%?",
+      "B": "Yes or No if census tract MFI over area income is <=80%"
+    },
+    {
+      "A": "Column H. Census Tract Unemployment Rate (%) 2016-2020",
+      "B": "2016-2020 American Community Survey, census tract unemployment rate."
+    },
+    {
+      "A": "Column I. County Code",
+      "B": "The 5-digit FIPS code for the county."
+    },
+    {
+      "A": "Column J. State Name",
+      "B": "The name of the state or US territory"
+    },
+    {
+      "A": "Column K. County Name",
+      "B": "The name of the county"
+    },
+    {
+      "A": "Column L. Tract Unemployment to National Unemployment Ratio",
+      "B": "The unemployment rate ratio is the ratio between the census tract unemployment rate and the national unemployment rate, which is 5.4 percent. "
+    },
+    {
+      "A": "Column M. Population for whom poverty is determined",
+      "B": "The U.S. Census Bureau defines the \"population for whom poverty status is determined\" as the civilian noninstitutionalized population living in households. It specifically excludes individuals in institutional group quarters (e.g., prisons, nursing homes), military barracks, college dormitories, and unrelated individuals under 15 years old."
+    },
+    {
+      "A": "Column O. Severe Distress",
+      "B": "Severe distress=LIC AND (Poverty>30%; MFI<=60%;Unemployment>=1.5)"
+    },
+    {
+      "A": "Column P. Deep Distress",
+      "B": "Deep distress=LIC AND (Poverty>40%; MFI<=40%;Unemployment>=2.5)"
+    },
+    {
+      "A": "High Migration Rural County Census Tract for Deep Distress",
+      "B": "The New Markets Tax Credit (NMTC) Program supports activities in eligible Low-Income Communities (LICs), which are defined by statute as population census tracts with a poverty rate of 20 percent or greater or a median family income (MFI) at or below 80 percent of the applicable area median family income (26 USC \u00a745D(e)). \n\nSection 223 of the American Jobs Creation Act of 2004 (P.L. 108-357, 118 Stat. 1418) amended the definition of LICs to include, among other things, census tracts in High Migration Rural Counties with a median family income at or below 85 percent of the applicable area median family income. A High Migration Rural County is any county which, during the 20-year period ending with the year in which the most recent census was conducted, has a net out-migration of inhabitants from the county of at least 10 percent of the population of the county at the beginning of such period. The CDFI Fund has identified the following census tracts that, based on U.S. Census Bureau data, qualify under this special provision. These are census tracts that have become eligible for NMTC investments pursuant to the American Jobs Creation Act. A list of these qualifying census tracts is below. ",
+      "C": "",
+      "D": "",
+      "E": "",
+      "F": "",
+      "G": "",
+      "H": "",
+      "I": "",
+      "J": "",
+      "K": "",
+      "L": "",
+      "M": "",
+      "N": ""
+    }
+  ],
+  "income_units_note": "Column F values are stored as ratios (e.g. 0.8 = 80%), despite percent wording in header. Official flags are used unchanged."
+}

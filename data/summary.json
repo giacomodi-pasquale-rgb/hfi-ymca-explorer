@@ -2,31 +2,55 @@
   "All NYC": {
     "tracts": 2229,
     "median_km": 2.543443,
-    "screen_tracts": 400
+    "screen_tracts": 400,
+    "nmtc_eligible": 1194,
+    "nmtc_severe": 806,
+    "nmtc_deep": 338,
+    "screen_and_nmtc_eligible": 113
   },
   "Bronx": {
     "tracts": 344,
     "median_km": 2.833564,
-    "screen_tracts": 25
+    "screen_tracts": 25,
+    "nmtc_eligible": 280,
+    "nmtc_severe": 247,
+    "nmtc_deep": 149,
+    "screen_and_nmtc_eligible": 7
   },
   "Brooklyn": {
     "tracts": 777,
     "median_km": 2.377128,
-    "screen_tracts": 83
+    "screen_tracts": 83,
+    "nmtc_eligible": 464,
+    "nmtc_severe": 304,
+    "nmtc_deep": 110,
+    "screen_and_nmtc_eligible": 31
   },
   "Manhattan": {
     "tracts": 302,
     "median_km": 1.4303225,
-    "screen_tracts": 8
+    "screen_tracts": 8,
+    "nmtc_eligible": 113,
+    "nmtc_severe": 83,
+    "nmtc_deep": 41,
+    "screen_and_nmtc_eligible": 2
   },
   "Queens": {
     "tracts": 686,
     "median_km": 2.92932,
-    "screen_tracts": 220
+    "screen_tracts": 220,
+    "nmtc_eligible": 307,
+    "nmtc_severe": 154,
+    "nmtc_deep": 32,
+    "screen_and_nmtc_eligible": 59
   },
   "Staten Island": {
     "tracts": 120,
     "median_km": 3.340232,
-    "screen_tracts": 64
+    "screen_tracts": 64,
+    "nmtc_eligible": 30,
+    "nmtc_severe": 18,
+    "nmtc_deep": 6,
+    "screen_and_nmtc_eligible": 14
   }
 }

@@ -1,6 +1,6 @@
 {
   "snapshot": "2026-11-30",
-  "inventory_version": "0.2 public-directory reconciliation",
+  "inventory_version": "0.3 public-directory YMCA reconciliation plus official NMTC geography",
   "ymca_source": "https://ymcanyc.org/locations",
   "public_directory_entries": 24,
   "matched_to_initial_source": 23,
@@ -19,5 +19,15 @@
   "files": {
     "hfi_tracts.geojson": "b98a7bf49ce38b4bb558424aead684668a120c32267c913268ba899e71896c73",
     "ymca_locations.geojson": "dc3c3ead42dfee6981bd904de5c829347eec43f85dd5db46bf95f752b4866547"
+  },
+  "nmtc": {
+    "source": "https://www.cdfifund.gov/system/files/2026-09/NMTC_LIC_Eligibility_Dataset_9_3_2026.xlsx",
+    "geography": "2020 tract identifiers; full geometry vintage audit outstanding",
+    "acs": "2016-2020",
+    "official_nyc_records": 2327,
+    "matched_hfi_records": 2229,
+    "outside_hfi_map": 98,
+    "flags_recalculated": false,
+    "project_financing_eligibility_determined": false
   }
 }

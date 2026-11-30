@@ -23,3 +23,12 @@ assert sum(s[b]['tracts'] for b in s if b!='All NYC')==2229
 assert len(re.findall(r'<section id=',(P/'index.html').read_text()))==3
 for filename in ['styles.css','app.js','data.js','README.md','data/provenance.json']:assert (P/filename).is_file()
 print('PASS: inventory, restricted-site flags, public-only YMCA schema, tract integrity and screening totals.')
+# Official flags must be exact, complete matches; missing data are never treated as NO.
+official={r['GEOID']:r for r in csv.DictReader((D/'nmtc_nyc_official.csv').open())}
+assert len(official)==2327 and len(set(official)-{row['GEOID'] for row in r})==98
+for row in r:
+ o=official[row['GEOID']]
+ assert row['nmtc_eligible']==o['lic_eligible'] and row['nmtc_severe']==o['severe_distress'] and row['nmtc_deep']==o['deep_distress']
+assert s['All NYC']['nmtc_eligible']==1194 and s['All NYC']['nmtc_severe']==806 and s['All NYC']['nmtc_deep']==338
+assert s['All NYC']['screen_and_nmtc_eligible']==113 and s['Brooklyn']['screen_and_nmtc_eligible']==31
+print('PASS: 2,229 exact official joins, 98 uncovered tracts documented, flags preserved, overlap counts verified.')
