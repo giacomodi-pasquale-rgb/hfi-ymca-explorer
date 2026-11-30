@@ -1,0 +1,32 @@
+{
+  "All NYC": {
+    "tracts": 2229,
+    "median_km": 2.543443,
+    "screen_tracts": 400
+  },
+  "Bronx": {
+    "tracts": 344,
+    "median_km": 2.833564,
+    "screen_tracts": 25
+  },
+  "Brooklyn": {
+    "tracts": 777,
+    "median_km": 2.377128,
+    "screen_tracts": 83
+  },
+  "Manhattan": {
+    "tracts": 302,
+    "median_km": 1.4303225,
+    "screen_tracts": 8
+  },
+  "Queens": {
+    "tracts": 686,
+    "median_km": 2.92932,
+    "screen_tracts": 220
+  },
+  "Staten Island": {
+    "tracts": 120,
+    "median_km": 3.340232,
+    "screen_tracts": 64
+  }
+}
