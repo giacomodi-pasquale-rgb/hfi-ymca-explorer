@@ -1,0 +1,59 @@
+{
+  "profile_id": "NY-11",
+  "reviewed": "2026-12-03",
+  "boundary": {
+    "source": "U.S. Census Bureau TIGERweb",
+    "layer": "119th Congressional Districts; ACS 2025 - January 1, 2025 vintage",
+    "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Legislative/MapServer/8",
+    "query": "GEOID='3611'; outSR=4326; f=geojson",
+    "sha256": "e1f4ffa21c1d63d27f3982940ecf61b4aa8480b693fe0504937e248c4449563a"
+  },
+  "gallup": {
+    "source": "West Health\u2013Gallup, New York Congressional District 11 report",
+    "source_url": "https://westhealth.gallup.com/explore/congressional-districts",
+    "methodology_url": "https://westhealth.gallup.com/methodology#cd-methodology",
+    "technical_report_url": "https://westhealth.gallup.com/api/download/congressional-district-methodology",
+    "permissions_url": "https://www.gallup.com/corporate/198173/gallup-permissions.aspx",
+    "provided_report_sha256": "97768361038d2bd7927c89acd9663a5700d5f3095dbf08a323bb6d09b10abe8e",
+    "survey_dates": "2026-05-18 to 2026-07-05",
+    "national_sample_n": 21772,
+    "estimation": "Multilevel Regression and Poststratification (MRP)",
+    "geography": "119th Congress (2025 boundaries); New York not in nine-state redistricting adjustment",
+    "credible_intervals": null,
+    "uncertainty_note": "District-specific intervals and district sample sizes are not supplied in the provided one-page report. National/state survey margins of error do not apply to modeled district estimates. No significance tests performed.",
+    "validation_note": "The 2026 technical report describes state-aggregate validation; no independent district-targeted validation sample in this wave.",
+    "reuse_scope": "Three selected attributed findings cited in original analysis. No report, scorecard, charts, full table or bulk Gallup dataset redistributed; no blanket reuse license asserted.",
+    "metrics": [
+      {
+        "id": "cost_burden",
+        "label": "Major healthcare cost burden",
+        "percent": 28,
+        "description": "Modeled share reporting healthcare costs as a major financial burden for their household."
+      },
+      {
+        "id": "wait_delays",
+        "label": "Appointment wait-time delays",
+        "percent": 44,
+        "description": "Modeled share experiencing delayed healthcare in the past year because of long appointment waits."
+      },
+      {
+        "id": "location_barriers",
+        "label": "Location or distance barriers",
+        "percent": 12,
+        "description": "Modeled share whose healthcare access was prevented or delayed by the distance to, or location of, medical professionals."
+      }
+    ]
+  },
+  "analysis": {
+    "projection": "EPSG:5070 equal-area",
+    "overlap_rule": "Intersection exceeds 1 square metre and 0.001% of supplied tract geometry area; substantially within means at least 99.9% of tract area in district. Fractions include all supplied geometry, potentially water.",
+    "aggregation": "Descriptive summaries of whole supplied HFI tracts overlapping the district, not district population estimates. No population allocation or area-weighted HFI. Split-tract sensitivity is reported separately.",
+    "ymca_rule": "Published directory point covered by the district polygon. Proximity retains all 24 NYC sites, including sites outside the district.",
+    "limitations": [
+      "HFI boundary vintage remains unverified; matching tract IDs is not a geometry certification.",
+      "98 official NYC NMTC tracts without HFI remain outside this map; district coverage completeness is not established.",
+      "Survey, HFI, YMCA and NMTC snapshots differ; no temporal or causal inference.",
+      "No Gallup estimate assigned to a tract or YMCA service area; no HFI validation or YMCA effect estimated."
+    ]
+  }
+}

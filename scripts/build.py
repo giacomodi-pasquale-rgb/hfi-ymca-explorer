@@ -29,6 +29,12 @@ summary={}
 for borough in ['All NYC','Bronx','Brooklyn','Manhattan','Queens','Staten Island']:
  rr=rows if borough=='All NYC' else [r for r in rows if r['borough']==borough];summary[borough]={'tracts':len(rr),'median_km':statistics.median(r['distance_km'] for r in rr),'screen_tracts':sum(r['high_hfi_over_2km'] for r in rr),'nmtc_eligible':sum(r['nmtc_eligible']=='YES' for r in rr),'nmtc_severe':sum(r['nmtc_severe']=='YES' for r in rr),'nmtc_deep':sum(r['nmtc_deep']=='YES' for r in rr),'screen_and_nmtc_eligible':sum(r['high_hfi_over_2km'] and r['nmtc_eligible']=='YES' for r in rr)}
 payload={'tracts':tracts,'ys':points,'q':q,'breaks':breaks,'summary':summary,'snapshot':'2026-11-30','nmtc_coverage':{'official_nyc_tracts':len(nmtc),'hfi_matched':len(rows),'official_not_in_hfi':len(set(nmtc)-{r['GEOID'] for r in rows})}}
+# District overlap is a separate geography annotation, never a Gallup tract estimate.
+cd={r['GEOID']:r for r in csv.DictReader((D/'ny11_tract_overlap.csv').open())}
+for t in tracts:
+ t['cd11']=cd[t['g']]['overlap_class'];t['cd11_fraction']=float(cd[t['g']]['tract_area_fraction_in_district'])
+boundary=json.loads((D/'ny11_cd119.geojson').read_text())['features'][0]
+payload['district11']={'path':path(boundary['geometry']),'summary':json.loads((D/'district11_summary.json').read_text()),'sources':json.loads((D/'district11_sources.json').read_text())}
 (ROOT/'data.js').write_text('window.HFI_YMCA_DATA='+json.dumps(payload,separators=(',',':'))+';\n')
 with (D/'tract_screening.csv').open('w') as fp:w=csv.DictWriter(fp,list(rows[0]));w.writeheader();w.writerows(rows)
 (D/'summary.json').write_text(json.dumps(summary,indent=2))

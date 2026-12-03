@@ -1,0 +1,42 @@
+{
+  "profile_id": "NY-11",
+  "overlapping_tracts": {
+    "tracts": 212,
+    "median_hfi": 0.40724929545,
+    "median_distance_km": 3.858726,
+    "screen_tracts": 90,
+    "nmtc_eligible": 84,
+    "nmtc_severe": 43,
+    "nmtc_deep": 10,
+    "screen_and_nmtc_eligible": 26,
+    "borough_counts": {
+      "Brooklyn": 92,
+      "Staten Island": 120
+    }
+  },
+  "substantially_within_tracts": {
+    "tracts": 196,
+    "median_hfi": 0.4463805065,
+    "median_distance_km": 3.8659815,
+    "screen_tracts": 87,
+    "nmtc_eligible": 72,
+    "nmtc_severe": 38,
+    "nmtc_deep": 9,
+    "screen_and_nmtc_eligible": 24,
+    "borough_counts": {
+      "Brooklyn": 76,
+      "Staten Island": 120
+    }
+  },
+  "split_tracts": 16,
+  "ymca_site_ids": [
+    "YMCA-NYC-broadway-ymca",
+    "YMCA-NYC-south-shore-ymca"
+  ],
+  "ymca_site_count": 2,
+  "geometry_software": {
+    "shapely": "2.2.0"
+  },
+  "population_estimate_computed": false,
+  "gallup_tract_estimates_computed": false
+}

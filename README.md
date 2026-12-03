@@ -96,3 +96,34 @@ python3 scripts/import_nmtc.py /path/to/NMTC_LIC_Eligibility_Dataset_9_3_2026.xl
 python3 scripts/build.py
 python3 scripts/check.py
 ```
+
+
+## Version 0.4 — District 11 contextual profile (3 December 2026)
+
+Adds a dedicated NY-11 profile, matching Census boundary, map selection and split-tract sensitivity. The profile cites three selected findings from the user-supplied West Health–Gallup District 11 report (major cost burden 28%, appointment wait-time delays 44%, medical location/distance barriers 12%). These are 2026 MRP district estimates, not direct district survey percentages. Survey dates: 18 May–5 July 2026; national n=21,772. The original scorecard, wording, design, full table and PDF are not redistributed. No bulk Gallup data are collected or published. Findings are attributed with a link to the original report tool and methodology; source rights remain with Gallup. Broader republication or bulk integration needs appropriate permission. See [Gallup permissions](https://www.gallup.com/corporate/198173/gallup-permissions.aspx).
+
+### Geography and interpretation
+
+- Census TIGERweb Legislative layer 8, **119th Congressional Districts; ACS 2025 – January 1, 2025 vintage**, filtered to `GEOID=3611`. The service's current default layer 0 is 120th Congress and is not used. Gallup retains 119th geography for New York; its 2026 redistricting adjustment concerns nine other states.
+- Source polygon is pinned in `data/ny11_cd119.geojson`; URL, query and SHA-256 appear in `data/district11_sources.json`.
+- Intersect original supplied HFI polygons against the district in EPSG:5070. Count intersections only above both 1 m² and 0.001% of tract geometry area. Tracts at least 99.9% within are classified `inside`; other retained overlaps are `split`. Geometry area may include water. No population is assigned by area.
+- **212** supplied HFI tract geometries overlap: **120 Staten Island, 92 Brooklyn**. **196** are substantially within; **16** are partial overlaps. The map clips tract display to the district boundary while retaining whole-tract values. The profile compares all overlapping tracts with the substantially-within subset. Full HFI geometry-vintage certification remains outstanding.
+- Unweighted whole-tract HFI median: 0.407 versus 0.446 excluding partial tracts. Median nearest-YMCA reference-point proximity: 3.86 km versus 3.87 km excluding partial tracts. High-HFI/>2 km screen: 90 versus 87; official LIC flags: 84 versus 72; both conditions together: 26 versus 24. These are descriptive tract counts, not people, eligible investments or population estimates.
+- Two published YMCA points fall inside the polygon: Broadway and South Shore. Nearest-site calculations still consider all 24 NYC sites, including sites outside the district. Sites outside NYC remain excluded. Directory coordinates are not entrance-validated.
+- District survey estimates are never copied into tract fields, downscaled, averaged with HFI or used as a validation outcome. No confidence intervals, significance tests, district rankings or YMCA effects are invented. The provided scorecard omits district-specific intervals and sample sizes. Gallup's technical report describes state-aggregate validation for 2026, without an independent district-targeted validation sample. National/state margins of error do not apply to district MRP estimates.
+- Gallup's medical-professional location measure and our YMCA proximity measure concern different services. Survey, district boundary, HFI, YMCA and NMTC vintages differ. The 98 official NYC NMTC records outside HFI remain excluded; completeness of HFI coverage within NY-11 is not certified.
+
+### Rebuild
+
+`build_district.py` requires Shapely 2.2+ and pyproj 3.8+; the ordinary map build remains standard-library only. Inputs are pinned, so reconstruction makes no external requests. Rebuild base tract measures first if HFI/YMCA inputs change, then rebuild the district audit, then rebuild the browser payload again:
+
+```sh
+python3 scripts/build.py
+python3 scripts/build_district.py
+python3 scripts/build.py
+python3 scripts/check.py
+```
+
+For a fresh setup, the committed district audit/summary allow `build.py` to run before the spatial dependencies are installed. To regenerate the spatial audit, install `scripts/requirements-spatial.txt` in an isolated environment. Sources and thresholds are recorded; manually verify cited findings against the original report before updating their values. Gallup is not queried by any build script.
+
+Additional public files: `data/ny11_tract_overlap.csv` (all supplied HFI tract classifications), `data/district11_summary.json` (descriptive geographic summaries), and `data/district11_sources.json` (source and uncertainty notes). The profile includes a print option for a meeting brief. Only NY-11 has a contextual profile in this release; no estimates are fabricated for other districts.
