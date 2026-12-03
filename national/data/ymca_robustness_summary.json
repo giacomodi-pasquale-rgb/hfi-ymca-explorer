@@ -1,0 +1,408 @@
+{
+  "reviewed": "2026-12-03",
+  "evidence_review": {
+    "priority_cases_reviewed": 14,
+    "source_points_supported": 2,
+    "corrected_physical_points": 5,
+    "duplicate_groups_merged": 1,
+    "outdoor_program_sites_separated": 1,
+    "coordinate_cases_unresolved": 6,
+    "scope": "Targeted review of original >1km exact Census comparisons. Not full national verification."
+  },
+  "thresholds": {
+    "2": {
+      "stable_across_five_scenarios": 20427,
+      "scenario_dependent": 120,
+      "any_scenario": 20547,
+      "broad_after_review": 20444,
+      "before_after_screen_changes": 5
+    },
+    "5": {
+      "stable_across_five_scenarios": 19119,
+      "scenario_dependent": 368,
+      "any_scenario": 19487,
+      "broad_after_review": 19146,
+      "before_after_screen_changes": 10
+    },
+    "10": {
+      "stable_across_five_scenarios": 15571,
+      "scenario_dependent": 1020,
+      "any_scenario": 16591,
+      "broad_after_review": 15597,
+      "before_after_screen_changes": 29
+    },
+    "25": {
+      "stable_across_five_scenarios": 8067,
+      "scenario_dependent": 2666,
+      "any_scenario": 10733,
+      "broad_after_review": 8081,
+      "before_after_screen_changes": 1
+    }
+  },
+  "state_10km": [
+    {
+      "state": "AK",
+      "scored_tracts": 174,
+      "broad_screen": 50,
+      "stable_across_five_scenarios": 50,
+      "scenario_dependent": 6
+    },
+    {
+      "state": "AL",
+      "scored_tracts": 1429,
+      "broad_screen": 481,
+      "stable_across_five_scenarios": 480,
+      "scenario_dependent": 6
+    },
+    {
+      "state": "AR",
+      "scored_tracts": 821,
+      "broad_screen": 261,
+      "stable_across_five_scenarios": 261,
+      "scenario_dependent": 4
+    },
+    {
+      "state": "AZ",
+      "scored_tracts": 1738,
+      "broad_screen": 298,
+      "stable_across_five_scenarios": 298,
+      "scenario_dependent": 3
+    },
+    {
+      "state": "CA",
+      "scored_tracts": 9046,
+      "broad_screen": 623,
+      "stable_across_five_scenarios": 622,
+      "scenario_dependent": 18
+    },
+    {
+      "state": "CO",
+      "scored_tracts": 1435,
+      "broad_screen": 249,
+      "stable_across_five_scenarios": 249,
+      "scenario_dependent": 7
+    },
+    {
+      "state": "CT",
+      "scored_tracts": 875,
+      "broad_screen": 98,
+      "stable_across_five_scenarios": 98,
+      "scenario_dependent": 32
+    },
+    {
+      "state": "DC",
+      "scored_tracts": 205,
+      "broad_screen": 0,
+      "stable_across_five_scenarios": 0,
+      "scenario_dependent": 0
+    },
+    {
+      "state": "DE",
+      "scored_tracts": 256,
+      "broad_screen": 56,
+      "stable_across_five_scenarios": 56,
+      "scenario_dependent": 0
+    },
+    {
+      "state": "FL",
+      "scored_tracts": 5069,
+      "broad_screen": 631,
+      "stable_across_five_scenarios": 629,
+      "scenario_dependent": 42
+    },
+    {
+      "state": "GA",
+      "scored_tracts": 2783,
+      "broad_screen": 804,
+      "stable_across_five_scenarios": 803,
+      "scenario_dependent": 47
+    },
+    {
+      "state": "HI",
+      "scored_tracts": 418,
+      "broad_screen": 42,
+      "stable_across_five_scenarios": 42,
+      "scenario_dependent": 2
+    },
+    {
+      "state": "IA",
+      "scored_tracts": 893,
+      "broad_screen": 258,
+      "stable_across_five_scenarios": 258,
+      "scenario_dependent": 14
+    },
+    {
+      "state": "ID",
+      "scored_tracts": 452,
+      "broad_screen": 104,
+      "stable_across_five_scenarios": 104,
+      "scenario_dependent": 3
+    },
+    {
+      "state": "IL",
+      "scored_tracts": 3256,
+      "broad_screen": 424,
+      "stable_across_five_scenarios": 424,
+      "scenario_dependent": 36
+    },
+    {
+      "state": "IN",
+      "scored_tracts": 1683,
+      "broad_screen": 332,
+      "stable_across_five_scenarios": 331,
+      "scenario_dependent": 48
+    },
+    {
+      "state": "KS",
+      "scored_tracts": 815,
+      "broad_screen": 165,
+      "stable_across_five_scenarios": 165,
+      "scenario_dependent": 1
+    },
+    {
+      "state": "KY",
+      "scored_tracts": 1296,
+      "broad_screen": 365,
+      "stable_across_five_scenarios": 365,
+      "scenario_dependent": 14
+    },
+    {
+      "state": "LA",
+      "scored_tracts": 1362,
+      "broad_screen": 297,
+      "stable_across_five_scenarios": 297,
+      "scenario_dependent": 4
+    },
+    {
+      "state": "MA",
+      "scored_tracts": 1592,
+      "broad_screen": 156,
+      "stable_across_five_scenarios": 154,
+      "scenario_dependent": 39
+    },
+    {
+      "state": "MD",
+      "scored_tracts": 1458,
+      "broad_screen": 267,
+      "stable_across_five_scenarios": 266,
+      "scenario_dependent": 30
+    },
+    {
+      "state": "ME",
+      "scored_tracts": 399,
+      "broad_screen": 149,
+      "stable_across_five_scenarios": 148,
+      "scenario_dependent": 29
+    },
+    {
+      "state": "MI",
+      "scored_tracts": 2896,
+      "broad_screen": 727,
+      "stable_across_five_scenarios": 727,
+      "scenario_dependent": 68
+    },
+    {
+      "state": "MN",
+      "scored_tracts": 1499,
+      "broad_screen": 462,
+      "stable_across_five_scenarios": 462,
+      "scenario_dependent": 25
+    },
+    {
+      "state": "MO",
+      "scored_tracts": 1646,
+      "broad_screen": 371,
+      "stable_across_five_scenarios": 370,
+      "scenario_dependent": 17
+    },
+    {
+      "state": "MS",
+      "scored_tracts": 869,
+      "broad_screen": 306,
+      "stable_across_five_scenarios": 306,
+      "scenario_dependent": 9
+    },
+    {
+      "state": "MT",
+      "scored_tracts": 315,
+      "broad_screen": 114,
+      "stable_across_five_scenarios": 114,
+      "scenario_dependent": 3
+    },
+    {
+      "state": "NC",
+      "scored_tracts": 2644,
+      "broad_screen": 693,
+      "stable_across_five_scenarios": 688,
+      "scenario_dependent": 59
+    },
+    {
+      "state": "ND",
+      "scored_tracts": 228,
+      "broad_screen": 87,
+      "stable_across_five_scenarios": 87,
+      "scenario_dependent": 2
+    },
+    {
+      "state": "NE",
+      "scored_tracts": 548,
+      "broad_screen": 107,
+      "stable_across_five_scenarios": 107,
+      "scenario_dependent": 6
+    },
+    {
+      "state": "NH",
+      "scored_tracts": 347,
+      "broad_screen": 112,
+      "stable_across_five_scenarios": 111,
+      "scenario_dependent": 6
+    },
+    {
+      "state": "NJ",
+      "scored_tracts": 2165,
+      "broad_screen": 242,
+      "stable_across_five_scenarios": 241,
+      "scenario_dependent": 64
+    },
+    {
+      "state": "NM",
+      "scored_tracts": 599,
+      "broad_screen": 164,
+      "stable_across_five_scenarios": 164,
+      "scenario_dependent": 2
+    },
+    {
+      "state": "NV",
+      "scored_tracts": 769,
+      "broad_screen": 97,
+      "stable_across_five_scenarios": 97,
+      "scenario_dependent": 0
+    },
+    {
+      "state": "NY",
+      "scored_tracts": 5246,
+      "broad_screen": 602,
+      "stable_across_five_scenarios": 602,
+      "scenario_dependent": 31
+    },
+    {
+      "state": "OH",
+      "scored_tracts": 3153,
+      "broad_screen": 448,
+      "stable_across_five_scenarios": 447,
+      "scenario_dependent": 54
+    },
+    {
+      "state": "OK",
+      "scored_tracts": 1192,
+      "broad_screen": 323,
+      "stable_across_five_scenarios": 322,
+      "scenario_dependent": 5
+    },
+    {
+      "state": "OR",
+      "scored_tracts": 990,
+      "broad_screen": 191,
+      "stable_across_five_scenarios": 191,
+      "scenario_dependent": 8
+    },
+    {
+      "state": "PA",
+      "scored_tracts": 3403,
+      "broad_screen": 566,
+      "stable_across_five_scenarios": 565,
+      "scenario_dependent": 98
+    },
+    {
+      "state": "RI",
+      "scored_tracts": 246,
+      "broad_screen": 8,
+      "stable_across_five_scenarios": 8,
+      "scenario_dependent": 2
+    },
+    {
+      "state": "SC",
+      "scored_tracts": 1308,
+      "broad_screen": 368,
+      "stable_across_five_scenarios": 368,
+      "scenario_dependent": 15
+    },
+    {
+      "state": "SD",
+      "scored_tracts": 242,
+      "broad_screen": 93,
+      "stable_across_five_scenarios": 93,
+      "scenario_dependent": 6
+    },
+    {
+      "state": "TN",
+      "scored_tracts": 1681,
+      "broad_screen": 443,
+      "stable_across_five_scenarios": 442,
+      "scenario_dependent": 22
+    },
+    {
+      "state": "TX",
+      "scored_tracts": 6842,
+      "broad_screen": 1377,
+      "stable_across_five_scenarios": 1375,
+      "scenario_dependent": 51
+    },
+    {
+      "state": "UT",
+      "scored_tracts": 705,
+      "broad_screen": 198,
+      "stable_across_five_scenarios": 198,
+      "scenario_dependent": 0
+    },
+    {
+      "state": "VA",
+      "scored_tracts": 2165,
+      "broad_screen": 459,
+      "stable_across_five_scenarios": 458,
+      "scenario_dependent": 55
+    },
+    {
+      "state": "VT",
+      "scored_tracts": 192,
+      "broad_screen": 88,
+      "stable_across_five_scenarios": 88,
+      "scenario_dependent": 0
+    },
+    {
+      "state": "WA",
+      "scored_tracts": 1769,
+      "broad_screen": 260,
+      "stable_across_five_scenarios": 260,
+      "scenario_dependent": 7
+    },
+    {
+      "state": "WI",
+      "scored_tracts": 1525,
+      "broad_screen": 389,
+      "stable_across_five_scenarios": 388,
+      "scenario_dependent": 14
+    },
+    {
+      "state": "WV",
+      "scored_tracts": 546,
+      "broad_screen": 128,
+      "stable_across_five_scenarios": 128,
+      "scenario_dependent": 2
+    },
+    {
+      "state": "WY",
+      "scored_tracts": 159,
+      "broad_screen": 64,
+      "stable_across_five_scenarios": 64,
+      "scenario_dependent": 4
+    }
+  ],
+  "interpretation": "Agreement across these specified inventory/coordinate scenarios is sensitivity stability, not validation, verified unmet need, a confidence interval or a causal YMCA effect. Conservative sensitivity is deliberately restrictive and is not a complete verified inventory.",
+  "conservative_rule": "Branch-record AND facility-coded candidates, plus NYC directory sites and explicitly official-reviewed physical sites; exclude six unresolved priority coordinates and identified specialized program roles.",
+  "before_after_review": {
+    "median_absolute_nearest_distance_change_km": 0.0,
+    "maximum_absolute_nearest_distance_change_km": 12.68997307051985,
+    "scored_tracts_changed_over_100m": 139
+  }
+}

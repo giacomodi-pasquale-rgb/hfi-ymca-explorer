@@ -4798,5 +4798,52 @@
       "source_point_not_entrance_validated"
     ],
     "classification": "camp"
+  },
+  {
+    "id": "YLOC-46396769bac513",
+    "name": "Cherokee Outdoor YMCA on Lake Allatoona",
+    "association_number": "1361",
+    "association_name": "YMCA of Metropolitan Atlanta",
+    "branch_number": "1367",
+    "state": "GA",
+    "city": "Woodstock",
+    "address": "201 E Bells Ferry Rd",
+    "zip": "30189",
+    "longitude": -84.575562083547,
+    "latitude": 34.152978987641,
+    "source_level": "Branch",
+    "source_facility_class": "Facility",
+    "website": "https://ymcaatlanta.org",
+    "source": "Y-USA ArcGIS selected-field extract",
+    "independently_verified": false,
+    "membership_access": "unverified",
+    "flags": [
+      "operating_status_not_independently_confirmed",
+      "source_point_not_entrance_validated",
+      "official_published_coordinate_applied"
+    ],
+    "classification": "official_outdoor_program_site",
+    "source_ids": [
+      "YUSA-486"
+    ],
+    "co_location_group": false,
+    "has_branch_record": true,
+    "has_facility_code_or_NYC_review": true,
+    "coordinate_hold": false,
+    "census_address_comparison_km": 3.799065,
+    "census_address_match_type": "Exact",
+    "evidence_review": {
+      "reviewed": "2026-12-03",
+      "status": "program_site_separated",
+      "evidence_url": "https://www.ymcaatlanta.org/locations/cherokee-outdoor-ymca-program-site-only",
+      "decision": "Official page identifies a program-only outdoor/day-camp/retreat site. Move to separate program/camp overlay, with official matching JSON-LD coordinates; not treated as closed."
+    },
+    "source_coordinate_before_review": [
+      -84.544362,
+      34.1361900000001
+    ],
+    "priority_coordinate_unresolved": false,
+    "coordinate_provenance": "https://www.ymcaatlanta.org/locations/cherokee-outdoor-ymca-program-site-only",
+    "program_role": "outdoor_daycamp_retreat"
   }
 ]

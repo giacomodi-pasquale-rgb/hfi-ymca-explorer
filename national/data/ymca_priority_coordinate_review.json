@@ -10,7 +10,16 @@
     "census_longitude": -82.445523515738,
     "census_latitude": 27.098382769237,
     "difference_km": 4.991594,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "unresolved",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://www.ymcaswfl.org/contact-us",
+    "decision": "The listed association address and physical service-site role are not established by the reviewed official pages. Retain original candidate and exclude in conservative sensitivity; no automatic Census substitution.",
+    "official_point": null,
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -82.3998951789999,
+      27.079279791
+    ]
   },
   {
     "id": "YLOC-d1206f2d4d159f",
@@ -23,7 +32,19 @@
     "census_longitude": -75.817702821601,
     "census_latitude": 39.575877376251,
     "difference_km": 4.64243,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "source_supported",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://ymcachesapeake.org/locations/cecil-county-family-ymca",
+    "decision": "Official matching location JSON-LD agrees closely with the source point. Retain source coordinate; the distant Census result is not accepted as a correction.",
+    "official_point": {
+      "longitude": -75.852083,
+      "latitude": 39.608557
+    },
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -75.8513295,
+      39.608613
+    ]
   },
   {
     "id": "YLOC-bcd15121f6e5d7",
@@ -36,7 +57,19 @@
     "census_longitude": -96.00487611652,
     "census_latitude": 36.090124175807,
     "difference_km": 4.072047,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "coordinate_corrected",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://ymcatulsa.org/branch/herman-kate-kaiser/",
+    "decision": "Use the marker in the official branch page OpenStreetMap embed, explicitly titled for this YMCA. Fitness and pool amenities confirmed on the page.",
+    "official_point": {
+      "longitude": -96.00304372642762,
+      "latitude": 36.08538786841527
+    },
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -96.00304372642762,
+      36.08538786841527
+    ]
   },
   {
     "id": "YLOC-46396769bac513",
@@ -49,7 +82,19 @@
     "census_longitude": -84.581002381483,
     "census_latitude": 34.151928985247,
     "difference_km": 3.799065,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "program_site_separated",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://www.ymcaatlanta.org/locations/cherokee-outdoor-ymca-program-site-only",
+    "decision": "Official page identifies a program-only outdoor/day-camp/retreat site. Move to separate program/camp overlay, with official matching JSON-LD coordinates; not treated as closed.",
+    "official_point": {
+      "longitude": -84.575562083547,
+      "latitude": 34.152978987641
+    },
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -84.575562083547,
+      34.152978987641
+    ]
   },
   {
     "id": "YLOC-ea6c4f22bc2fd2",
@@ -62,7 +107,19 @@
     "census_longitude": -96.240491563563,
     "census_latitude": 41.12380743071,
     "difference_km": 3.57408,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "coordinate_corrected",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://metroymca.org/gretna-crossing-ymca",
+    "decision": "Use matching official location JSON-LD, with current branch hours and facilities.",
+    "official_point": {
+      "longitude": -96.24133,
+      "latitude": 41.12595
+    },
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -96.24133,
+      41.12595
+    ]
   },
   {
     "id": "YLOC-88c8e193b0314c",
@@ -75,7 +132,19 @@
     "census_longitude": -74.873479952353,
     "census_latitude": 39.963151250208,
     "difference_km": 3.3946,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "source_supported",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://www.philaymca.org/locations/mt-laurel-ymca",
+    "decision": "Official matching location JSON-LD agrees closely with source. Retain source coordinate; distant Census match is not used to move the site.",
+    "official_point": {
+      "longitude": -74.91184,
+      "latitude": 39.972122
+    },
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -74.911572,
+      39.9720780000001
+    ]
   },
   {
     "id": "YLOC-7792d8f02081ab",
@@ -88,7 +157,16 @@
     "census_longitude": -78.927132548772,
     "census_latitude": 34.986163861932,
     "difference_km": 2.620119,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "unresolved",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://www.ymca.org/locations/hope-mills-family-ymca",
+    "decision": "National YMCA directory lists the address. Prior local branch URL returns 404; this does not establish closure. Physical coordinate and current access remain unresolved; exclude in conservative sensitivity.",
+    "official_point": null,
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -78.9482159999999,
+      34.9701390000001
+    ]
   },
   {
     "id": "YLOC-20795f10fe5f25",
@@ -101,7 +179,19 @@
     "census_longitude": -92.660170305886,
     "census_latitude": 41.306803988664,
     "difference_km": 1.842806,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "coordinate_corrected",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://www.mahaskaymca.org/",
+    "decision": "Use explicit official Google Maps coordinate link associated with 1521 Green Street. Official programs support a physical service location despite Association source role.",
+    "official_point": {
+      "longitude": -92.661201,
+      "latitude": 41.307593
+    },
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -92.661201,
+      41.307593
+    ]
   },
   {
     "id": "YLOC-5116be4d27331b",
@@ -114,7 +204,16 @@
     "census_longitude": -97.143485679481,
     "census_latitude": 32.849551736257,
     "difference_km": 1.609079,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "unresolved",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://ymcafw.org/locations/bedford-center/",
+    "decision": "Official page confirms 2801 Forest Ridge Drive and branch hours; no independently attributable coordinate resolved. Retain candidate, exclude in conservative sensitivity.",
+    "official_point": null,
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -97.130466,
+      32.859027
+    ]
   },
   {
     "id": "YLOC-a2ef1db21cad5b",
@@ -127,7 +226,16 @@
     "census_longitude": -86.391830070722,
     "census_latitude": 39.43740360673,
     "difference_km": 1.372956,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "unresolved",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://www.ymcamorgancounty.org/",
+    "decision": "Official site confirms services at 2039 E Morgan Street, so Association is not assumed to mean office. Exact physical coordinate remains unresolved; exclude in conservative sensitivity.",
+    "official_point": null,
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -86.4040184999999,
+      39.4294140000001
+    ]
   },
   {
     "id": "YLOC-d890da12a4e5a1",
@@ -140,7 +248,16 @@
     "census_longitude": -87.57738596867,
     "census_latitude": 33.184574358103,
     "difference_km": 1.37294,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "unresolved",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://www.ymcatuscaloosa.org/benjamin-barnes-ymca",
+    "decision": "Official branch page confirms 3011 Martin Luther King Boulevard. Independent physical coordinate not resolved. Retain candidate, exclude in conservative sensitivity.",
+    "official_point": null,
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -87.5738565,
+      33.196563
+    ]
   },
   {
     "id": "YLOC-b4bb62c0067632",
@@ -153,7 +270,20 @@
     "census_longitude": -76.07609902933,
     "census_latitude": 38.762628526559,
     "difference_km": 1.315727,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "duplicate_merged_coordinate_corrected",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://ymcachesapeake.org/locations/easton-family-ymca-peachblossom",
+    "decision": "Official physical branch at 202 Peachblossom Road identifies the same site as the separately mapped Easton Family YMCA at 202 Peach Blossom Road. Merge spelling variants, preserve both source identifiers, use official matching location JSON-LD point.",
+    "official_point": {
+      "longitude": -76.0783291,
+      "latitude": 38.7616399
+    },
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "retained_id": "YLOC-24dfdbab010586",
+    "resulting_coordinate": [
+      -76.0783291,
+      38.7616399
+    ]
   },
   {
     "id": "YLOC-7af667f89f3e09",
@@ -166,7 +296,16 @@
     "census_longitude": -73.863437789537,
     "census_latitude": 41.080122081359,
     "difference_km": 1.131654,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "unresolved_program_role_confirmed",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://www.ymcatarrytown.org/about-us",
+    "decision": "Official site confirms 139 Wildey Street as an early learning center and describes fitness programming as virtual. Retain as a childcare-specific candidate with explicit role; do not imply a general fitness facility. Physical coordinate remains unresolved; exclude in conservative sensitivity.",
+    "official_point": null,
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -73.8506115,
+      41.0769450000001
+    ]
   },
   {
     "id": "YLOC-848771326e76c4",
@@ -179,6 +318,18 @@
     "census_longitude": -74.693740031338,
     "census_latitude": 40.50209251958,
     "difference_km": 1.062453,
-    "status": "Unresolved coordinate-source discrepancy; verify physical site/entrance with authoritative directory or YMCA; do not overwrite automatically."
+    "status": "coordinate_corrected",
+    "reviewed": "2026-12-03",
+    "evidence_url": "https://www.gscymca.org/locations/hillsborough-ymca/",
+    "decision": "Use matching Hillsborough YMCA Place node at 19 E Mountain Road, rather than other branches in sitewide JSON-LD.",
+    "official_point": {
+      "longitude": -74.693716,
+      "latitude": 40.502528
+    },
+    "coordinate_ground_truth_or_entrance_certified": false,
+    "resulting_coordinate": [
+      -74.693716,
+      40.502528
+    ]
   }
 ]

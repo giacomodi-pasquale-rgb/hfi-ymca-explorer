@@ -7,31 +7,38 @@
   "high_hfi_threshold_q75": 0.6823479275000001,
   "scenarios": {
     "broad": {
-      "locations": 2142,
-      "median_nearest_km_scored_tracts": 7.961409792967289,
-      "high_hfi_over_2km": 20441,
-      "high_hfi_over_10km": 15568,
-      "high_hfi_over_25km": 8082
+      "locations": 2140,
+      "median_nearest_km_scored_tracts": 7.965824578712715,
+      "high_hfi_over_2km": 20444,
+      "high_hfi_over_10km": 15597,
+      "high_hfi_over_25km": 8081
     },
     "branch": {
-      "locations": 1635,
-      "median_nearest_km_scored_tracts": 9.746589766437545,
-      "high_hfi_over_2km": 20486,
-      "high_hfi_over_10km": 16133,
-      "high_hfi_over_25km": 10266
+      "locations": 1634,
+      "median_nearest_km_scored_tracts": 9.762434048527826,
+      "high_hfi_over_2km": 20489,
+      "high_hfi_over_10km": 16162,
+      "high_hfi_over_25km": 10265
     },
     "facility": {
-      "locations": 1930,
-      "median_nearest_km_scored_tracts": 8.548934081870286,
-      "high_hfi_over_2km": 20486,
-      "high_hfi_over_10km": 15940,
-      "high_hfi_over_25km": 8420
+      "locations": 1928,
+      "median_nearest_km_scored_tracts": 8.553378654792272,
+      "high_hfi_over_2km": 20489,
+      "high_hfi_over_10km": 15969,
+      "high_hfi_over_25km": 8419
+    },
+    "conservative": {
+      "locations": 1421,
+      "median_nearest_km_scored_tracts": 10.80137435711407,
+      "high_hfi_over_2km": 20534,
+      "high_hfi_over_10km": 16567,
+      "high_hfi_over_25km": 10722
     }
   },
   "coordinate_source_sensitivity": {
-    "median_absolute_nearest_distance_change_km": 0.03190596035577631,
+    "median_absolute_nearest_distance_change_km": 0.03182260422295258,
     "maximum_absolute_nearest_distance_change_km": 4.976585304333966,
-    "high_hfi_10km_screen_membership_changes": 65,
+    "high_hfi_10km_screen_membership_changes": 58,
     "purpose": "Sensitivity only. Exact Census-address points substitute where available; others retain source/NYC points. No claim either coordinate source is ground truth."
   },
   "default_screen_distance_km": 10,

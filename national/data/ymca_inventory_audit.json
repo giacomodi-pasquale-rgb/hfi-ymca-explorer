@@ -27,14 +27,14 @@
     "Branch": 1850,
     "missing": 1
   },
-  "working_location_groups": 2144,
-  "working_groups_50_states_dc": 2142,
+  "working_location_groups": 2142,
+  "working_groups_50_states_dc": 2140,
   "working_groups_PR": 2,
   "camps_separate": 200,
   "source_records_before_colocation_grouping": 2248,
   "classification_counts": {
-    "association_facility_candidate": 509,
-    "branch_candidate": 1611,
+    "association_facility_candidate": 508,
+    "branch_candidate": 1610,
     "NYC_directory_location": 24
   },
   "state_counts": {
@@ -48,7 +48,7 @@
     "DC": 2,
     "DE": 8,
     "FL": 102,
-    "GA": 61,
+    "GA": 60,
     "HI": 11,
     "IA": 45,
     "ID": 9,
@@ -58,7 +58,7 @@
     "KY": 32,
     "LA": 18,
     "MA": 88,
-    "MD": 31,
+    "MD": 30,
     "ME": 20,
     "MI": 46,
     "MN": 39,
@@ -91,8 +91,8 @@
     "WV": 7,
     "WY": 3
   },
-  "branch_record_scenario_count": 1635,
-  "facility_code_or_NYC_scenario_count": 1930,
+  "branch_record_scenario_count": 1634,
+  "facility_code_or_NYC_scenario_count": 1928,
   "excluded_reasons": {
     "association_nonfacility_or_unclassified_record_held": 143,
     "replaced_by_reviewed_NYC_public_directory_inventory": 25,
@@ -110,10 +110,30 @@
     "Non-Facility branch labels need definitions; NYC reconciliation showed that the label does not consistently exclude physical program locations.",
     "Association-facility candidates may include offices; branch-only and facility-code sensitivities are required.",
     "Camps are separate from ordinary community-location proximity calculations.",
-    "Source coordinates are not established as ground truth. No national coordinates silently corrected.",
     "Census tract reference points are not population-weighted; straight-line proximity is not travel time or eligibility.",
-    "YMCA proximity is a separate exposure; original HFI v2 scores are not altered."
+    "YMCA proximity is a separate exposure; original HFI v2 scores are not altered.",
+    "Coordinate corrections are explicit, evidence-linked and versioned; official page coordinates are not certified entrances. Six flagged coordinates remain unresolved."
   ],
+  "pre_evidence_review_counts": {
+    "working_location_groups": 2144,
+    "working_groups_50_states_dc": 2142,
+    "camps_separate": 200,
+    "branch_record_scenario_count": 1635,
+    "facility_code_or_NYC_scenario_count": 1930
+  },
+  "separate_camp_and_outdoor_program_groups": 201,
+  "post_review_source_spelling_variant_merges": 1,
+  "post_review_outdoor_program_sites_separated": 1,
+  "review_decisions": "ymca_review_decisions.json",
+  "evidence_review": {
+    "priority_cases_reviewed": 14,
+    "source_points_supported": 2,
+    "corrected_physical_points": 5,
+    "duplicate_groups_merged": 1,
+    "outdoor_program_sites_separated": 1,
+    "coordinate_cases_unresolved": 6,
+    "scope": "Targeted review of original >1km exact Census comparisons. Not full national verification."
+  },
   "publication_authorized_by_project_owner": true,
   "third_party_open_data_license_asserted": false,
   "source_owner_redistribution_clearance_documented": false
