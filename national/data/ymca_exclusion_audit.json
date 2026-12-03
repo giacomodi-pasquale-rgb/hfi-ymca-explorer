@@ -1,0 +1,968 @@
+[
+  {
+    "objectid": 25,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 30,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 48,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 60,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 78,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 79,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 93,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 101,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 104,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 171,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 191,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 202,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 213,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 218,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 267,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 273,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 281,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 299,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 317,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 396,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 404,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 418,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 431,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 459,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 484,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 513,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 524,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 530,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 537,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 554,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 565,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 584,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 587,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 613,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 624,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 631,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 635,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 678,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 698,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 727,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 779,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 796,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 836,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 851,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 866,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 871,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 886,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 891,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 903,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 914,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 927,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 932,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 956,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 964,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 965,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 966,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 967,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 968,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 969,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 970,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 971,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 972,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 973,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 974,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 975,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 976,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 977,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 978,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 979,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 980,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 981,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 982,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 983,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 984,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 985,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 986,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 987,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 1001,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1028,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1041,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1051,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1060,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1074,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1092,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1104,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1122,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1126,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1141,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1148,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1151,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1191,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1212,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1232,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1233,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1256,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1267,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1286,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1292,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1306,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1319,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1344,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1355,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1373,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1381,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1398,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1415,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1425,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1437,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1441,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1446,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1465,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1480,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1496,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1523,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1535,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1543,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1563,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1576,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1590,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1611,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1622,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1675,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1697,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1713,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1726,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1755,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1770,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1796,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1801,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1832,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1848,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1862,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1877,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1894,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1940,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1952,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 1984,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2004,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2030,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2049,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2065,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2070,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2098,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2119,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2159,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2170,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2181,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2195,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2227,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2254,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2261,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2274,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2310,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2334,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2335,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2364,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2377,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2400,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2419,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2432,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2451,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2468,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2479,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2515,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2528,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2536,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2586,
+    "reason": "association_nonfacility_or_unclassified_record_held",
+    "source_level": "Association",
+    "source_class": "Non-Facility"
+  },
+  {
+    "objectid": 2698,
+    "reason": "replaced_by_reviewed_NYC_public_directory_inventory"
+  },
+  {
+    "objectid": 2716,
+    "reason": "explicit_test_record"
+  },
+  {
+    "objectid": 2717,
+    "reason": "explicit_test_record"
+  }
+]

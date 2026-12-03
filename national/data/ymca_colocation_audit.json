@@ -1,0 +1,852 @@
+[
+  {
+    "source_ids": [
+      "YUSA-34",
+      "YUSA-40",
+      "YUSA-41"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-125",
+      "YUSA-127"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-145",
+      "YUSA-147"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-158",
+      "YUSA-160"
+    ],
+    "grouped": false,
+    "maximum_separation_km": 1.3192088078901054
+  },
+  {
+    "source_ids": [
+      "YUSA-193",
+      "YUSA-199",
+      "YUSA-200"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-211",
+      "YUSA-214"
+    ],
+    "grouped": false,
+    "maximum_separation_km": 3.573006292731101
+  },
+  {
+    "source_ids": [
+      "YUSA-231",
+      "YUSA-232"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-237",
+      "YUSA-239"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-240",
+      "YUSA-2612"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-241",
+      "YUSA-242"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-259",
+      "YUSA-261"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-269",
+      "YUSA-270"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-313",
+      "YUSA-314"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-327",
+      "YUSA-328"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-339",
+      "YUSA-342"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-441",
+      "YUSA-442"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-462",
+      "YUSA-468"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-471",
+      "YUSA-478"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-509",
+      "YUSA-511"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-535",
+      "YUSA-536"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-539",
+      "YUSA-540"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-550",
+      "YUSA-551"
+    ],
+    "grouped": false,
+    "maximum_separation_km": 1.0784549019481438
+  },
+  {
+    "source_ids": [
+      "YUSA-643",
+      "YUSA-644",
+      "YUSA-647",
+      "YUSA-648"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-653",
+      "YUSA-655"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-656",
+      "YUSA-657"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-658",
+      "YUSA-659"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-679",
+      "YUSA-683"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-759",
+      "YUSA-761"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-800",
+      "YUSA-801"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-808",
+      "YUSA-809"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-831",
+      "YUSA-832"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-835",
+      "YUSA-837"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-849",
+      "YUSA-850"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-854",
+      "YUSA-855"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-860",
+      "YUSA-861"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-882",
+      "YUSA-887"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-895",
+      "YUSA-896"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-897",
+      "YUSA-899"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-913",
+      "YUSA-918"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-946",
+      "YUSA-2618"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1014",
+      "YUSA-1016"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1019",
+      "YUSA-1022"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1039",
+      "YUSA-1043"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1091",
+      "YUSA-1093"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1095",
+      "YUSA-1097",
+      "YUSA-1100",
+      "YUSA-1102"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1198",
+      "YUSA-1200",
+      "YUSA-1202"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1229",
+      "YUSA-2588"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1243",
+      "YUSA-1248"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1244",
+      "YUSA-1259"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1298",
+      "YUSA-1300"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1343",
+      "YUSA-1372"
+    ],
+    "grouped": false,
+    "maximum_separation_km": 21.95582387251037
+  },
+  {
+    "source_ids": [
+      "YUSA-1350",
+      "YUSA-1357"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1351",
+      "YUSA-1352"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1353",
+      "YUSA-1358"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1397",
+      "YUSA-1400",
+      "YUSA-1403"
+    ],
+    "grouped": false,
+    "maximum_separation_km": 0.3154756195633609
+  },
+  {
+    "source_ids": [
+      "YUSA-1460",
+      "YUSA-1461"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1502",
+      "YUSA-1504"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1508",
+      "YUSA-2622"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.004516822839375277
+  },
+  {
+    "source_ids": [
+      "YUSA-1512",
+      "YUSA-1513",
+      "YUSA-1514"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1515",
+      "YUSA-1517"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1525",
+      "YUSA-1527"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1530",
+      "YUSA-1531"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1598",
+      "YUSA-1601"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1606",
+      "YUSA-1607"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1623",
+      "YUSA-1624"
+    ],
+    "grouped": false,
+    "maximum_separation_km": 10.723923518737688
+  },
+  {
+    "source_ids": [
+      "YUSA-1663",
+      "YUSA-1664"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1668",
+      "YUSA-1669"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1682",
+      "YUSA-1685"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1728",
+      "YUSA-1733",
+      "YUSA-1734"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1741",
+      "YUSA-1743"
+    ],
+    "grouped": false,
+    "maximum_separation_km": 0.7466496136271737
+  },
+  {
+    "source_ids": [
+      "YUSA-1787",
+      "YUSA-1788"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1820",
+      "YUSA-2642"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1822",
+      "YUSA-1823"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1906",
+      "YUSA-2610"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1912",
+      "YUSA-1913"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1919",
+      "YUSA-1920"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-1945",
+      "YUSA-1946"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2037",
+      "YUSA-2038"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2043",
+      "YUSA-2044"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2057",
+      "YUSA-2059"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2081",
+      "YUSA-2083"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2090",
+      "YUSA-2092"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2093",
+      "YUSA-2094"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2106",
+      "YUSA-2108"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2126",
+      "YUSA-2127"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2185",
+      "YUSA-2190"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2218",
+      "YUSA-2219"
+    ],
+    "grouped": false,
+    "maximum_separation_km": 4.060792853020849
+  },
+  {
+    "source_ids": [
+      "YUSA-2324",
+      "YUSA-2326"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2327",
+      "YUSA-2328"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2329",
+      "YUSA-2330"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2339",
+      "YUSA-2340"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2349",
+      "YUSA-2351"
+    ],
+    "grouped": false,
+    "maximum_separation_km": 6.852898496937772
+  },
+  {
+    "source_ids": [
+      "YUSA-2350",
+      "YUSA-2353"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.038556752326679156
+  },
+  {
+    "source_ids": [
+      "YUSA-2433",
+      "YUSA-2436"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2457",
+      "YUSA-2458"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2475",
+      "YUSA-2483"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2497",
+      "YUSA-2501"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2509",
+      "YUSA-2648"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2524",
+      "YUSA-2526"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2542",
+      "YUSA-2543"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2549",
+      "YUSA-2550"
+    ],
+    "grouped": false,
+    "maximum_separation_km": 8.89456962396879
+  },
+  {
+    "source_ids": [
+      "YUSA-2552",
+      "YUSA-2678"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.00011053744751300532
+  },
+  {
+    "source_ids": [
+      "YUSA-2564",
+      "YUSA-2565"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2569",
+      "YUSA-2681"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  },
+  {
+    "source_ids": [
+      "YUSA-2680",
+      "YUSA-2709"
+    ],
+    "grouped": true,
+    "maximum_separation_km": 0.0
+  }
+]

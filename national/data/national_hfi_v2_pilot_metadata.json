@@ -1,0 +1,62 @@
+{
+  "status": "Local research pilot, partial source coverage, not validated or released for operational use",
+  "eligible_tracts": 83344,
+  "reference_tracts": 84415,
+  "unscored_by_status": {
+    "population_zero": 793,
+    "population_under_500": 264,
+    "population_missing": 14
+  },
+  "core_source_records": 21906,
+  "mapped_address_locations": 19328,
+  "address_groups_with_divergent_geocodes": 432,
+  "calibration": {
+    "status": "candidate; not independently validated",
+    "reference": "50 states and DC, ACS population >=500, pooled unweighted tract reference",
+    "distance_offset_km": 5,
+    "inverse_distance": {
+      "mean": 0.11579476393665186,
+      "sd": 0.043998291241000784
+    },
+    "supply_per_person": {
+      "mean": 7.020577684866453e-05,
+      "sd": 0.00022643878458863132
+    },
+    "combined": {
+      "mean": 3.546575375266386e-16,
+      "sd": 1.5658902266783956
+    },
+    "provider_coverage_complete": false,
+    "capacity_weights": "One per mapped street-address group; not service hours, FTE or appointment capacity",
+    "formula_scope": "Mapped acute hospitals and safety-net primary-care locations only",
+    "production_release": false
+  },
+  "sensitivity": [
+    {
+      "distance_offset_km": 1,
+      "spearman_vs_5km": 0.997253145018307
+    },
+    {
+      "distance_offset_km": 10,
+      "spearman_vs_5km": 0.9994026976975438
+    },
+    {
+      "population_cutoff": ">0",
+      "reference_tracts": 83608,
+      "spearman_on_common_eligible_tracts": 0.9727726692274501
+    }
+  ],
+  "geocoder_scope": "Only exact address-range geocodes and published HRSA points with state/2024 tract agreement; non-exact matches remain held",
+  "geography": "2024 Census Gazetteer reference points, not population-weighted centroids or tract polygons",
+  "data_vintages": "Q3 2026 CMS; HRSA 3 Dec 2026; 2020-2024 ACS; Census 2024 tract geography",
+  "limitations": [
+    "Private primary-care offices and nonparticipating facilities are not comprehensively covered. This is a hospital and safety-net location footprint, not all healthcare.",
+    "Geocoding failures and held duplicate records can bias geography. State rates describe this source queue, not total healthcare coverage.",
+    "Co-located source records at a common normalized street address within 100 m are counted once; divergent geocodes stay separate. No clinical capacity is inferred.",
+    "A tract with zero mapped locations is not asserted to lack healthcare.",
+    "500-person cutoff and 5 km inverse-distance offset are exploratory specifications, not validated standards.",
+    "Straight-line proximity ignores routes, travel mode, fees, hours, referral eligibility and capacity.",
+    "Higher values mean lower mapped supply/proximity under this pilot, not measured patient-level care fragmentation.",
+    "Puerto Rico staged separately and not scored. No YMCA impact or causal health effect estimated."
+  ]
+}

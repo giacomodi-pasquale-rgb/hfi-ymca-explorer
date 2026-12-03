@@ -1,0 +1,512 @@
+[
+  {
+    "state": "AK",
+    "queued_records": 244,
+    "accepted_geography": 223,
+    "accepted_primary_care": 179,
+    "accepted_acute_hospital": 16,
+    "accepted_specialty": 28,
+    "held_or_unmatched": 21,
+    "acceptance_percent": 91.39
+  },
+  {
+    "state": "AL",
+    "queued_records": 811,
+    "accepted_geography": 551,
+    "accepted_primary_care": 320,
+    "accepted_acute_hospital": 50,
+    "accepted_specialty": 181,
+    "held_or_unmatched": 260,
+    "acceptance_percent": 67.94
+  },
+  {
+    "state": "AR",
+    "queued_records": 759,
+    "accepted_geography": 520,
+    "accepted_primary_care": 357,
+    "accepted_acute_hospital": 50,
+    "accepted_specialty": 113,
+    "held_or_unmatched": 239,
+    "acceptance_percent": 68.51
+  },
+  {
+    "state": "AZ",
+    "queued_records": 874,
+    "accepted_geography": 684,
+    "accepted_primary_care": 292,
+    "accepted_acute_hospital": 52,
+    "accepted_specialty": 340,
+    "held_or_unmatched": 190,
+    "acceptance_percent": 78.26
+  },
+  {
+    "state": "CA",
+    "queued_records": 5400,
+    "accepted_geography": 4549,
+    "accepted_primary_care": 2961,
+    "accepted_acute_hospital": 238,
+    "accepted_specialty": 1350,
+    "held_or_unmatched": 851,
+    "acceptance_percent": 84.24
+  },
+  {
+    "state": "CO",
+    "queued_records": 709,
+    "accepted_geography": 568,
+    "accepted_primary_care": 294,
+    "accepted_acute_hospital": 58,
+    "accepted_specialty": 216,
+    "held_or_unmatched": 141,
+    "acceptance_percent": 80.11
+  },
+  {
+    "state": "CT",
+    "queued_records": 374,
+    "accepted_geography": 322,
+    "accepted_primary_care": 191,
+    "accepted_acute_hospital": 14,
+    "accepted_specialty": 117,
+    "held_or_unmatched": 52,
+    "acceptance_percent": 86.1
+  },
+  {
+    "state": "DC",
+    "queued_records": 104,
+    "accepted_geography": 87,
+    "accepted_primary_care": 59,
+    "accepted_acute_hospital": 4,
+    "accepted_specialty": 24,
+    "held_or_unmatched": 17,
+    "acceptance_percent": 83.65
+  },
+  {
+    "state": "DE",
+    "queued_records": 93,
+    "accepted_geography": 62,
+    "accepted_primary_care": 12,
+    "accepted_acute_hospital": 3,
+    "accepted_specialty": 47,
+    "held_or_unmatched": 31,
+    "acceptance_percent": 66.67
+  },
+  {
+    "state": "FL",
+    "queued_records": 2544,
+    "accepted_geography": 1965,
+    "accepted_primary_care": 775,
+    "accepted_acute_hospital": 135,
+    "accepted_specialty": 1055,
+    "held_or_unmatched": 579,
+    "acceptance_percent": 77.24
+  },
+  {
+    "state": "GA",
+    "queued_records": 1608,
+    "accepted_geography": 1116,
+    "accepted_primary_care": 483,
+    "accepted_acute_hospital": 78,
+    "accepted_specialty": 555,
+    "held_or_unmatched": 492,
+    "acceptance_percent": 69.4
+  },
+  {
+    "state": "HI",
+    "queued_records": 231,
+    "accepted_geography": 201,
+    "accepted_primary_care": 119,
+    "accepted_acute_hospital": 17,
+    "accepted_specialty": 65,
+    "held_or_unmatched": 30,
+    "acceptance_percent": 87.01
+  },
+  {
+    "state": "IA",
+    "queued_records": 587,
+    "accepted_geography": 455,
+    "accepted_primary_care": 265,
+    "accepted_acute_hospital": 89,
+    "accepted_specialty": 101,
+    "held_or_unmatched": 132,
+    "acceptance_percent": 77.51
+  },
+  {
+    "state": "ID",
+    "queued_records": 356,
+    "accepted_geography": 267,
+    "accepted_primary_care": 173,
+    "accepted_acute_hospital": 32,
+    "accepted_specialty": 62,
+    "held_or_unmatched": 89,
+    "acceptance_percent": 75.0
+  },
+  {
+    "state": "IL",
+    "queued_records": 1626,
+    "accepted_geography": 1226,
+    "accepted_primary_care": 739,
+    "accepted_acute_hospital": 117,
+    "accepted_specialty": 370,
+    "held_or_unmatched": 400,
+    "acceptance_percent": 75.4
+  },
+  {
+    "state": "IN",
+    "queued_records": 1218,
+    "accepted_geography": 958,
+    "accepted_primary_care": 622,
+    "accepted_acute_hospital": 78,
+    "accepted_specialty": 258,
+    "held_or_unmatched": 260,
+    "acceptance_percent": 78.65
+  },
+  {
+    "state": "KS",
+    "queued_records": 617,
+    "accepted_geography": 429,
+    "accepted_primary_care": 224,
+    "accepted_acute_hospital": 92,
+    "accepted_specialty": 113,
+    "held_or_unmatched": 188,
+    "acceptance_percent": 69.53
+  },
+  {
+    "state": "KY",
+    "queued_records": 1229,
+    "accepted_geography": 841,
+    "accepted_primary_care": 581,
+    "accepted_acute_hospital": 74,
+    "accepted_specialty": 186,
+    "held_or_unmatched": 388,
+    "acceptance_percent": 68.43
+  },
+  {
+    "state": "LA",
+    "queued_records": 1240,
+    "accepted_geography": 871,
+    "accepted_primary_care": 550,
+    "accepted_acute_hospital": 83,
+    "accepted_specialty": 238,
+    "held_or_unmatched": 369,
+    "acceptance_percent": 70.24
+  },
+  {
+    "state": "MA",
+    "queued_records": 511,
+    "accepted_geography": 423,
+    "accepted_primary_care": 236,
+    "accepted_acute_hospital": 43,
+    "accepted_specialty": 144,
+    "held_or_unmatched": 88,
+    "acceptance_percent": 82.78
+  },
+  {
+    "state": "MD",
+    "queued_records": 804,
+    "accepted_geography": 625,
+    "accepted_primary_care": 136,
+    "accepted_acute_hospital": 37,
+    "accepted_specialty": 452,
+    "held_or_unmatched": 179,
+    "acceptance_percent": 77.74
+  },
+  {
+    "state": "ME",
+    "queued_records": 254,
+    "accepted_geography": 212,
+    "accepted_primary_care": 157,
+    "accepted_acute_hospital": 22,
+    "accepted_specialty": 33,
+    "held_or_unmatched": 42,
+    "acceptance_percent": 83.46
+  },
+  {
+    "state": "MI",
+    "queued_records": 1203,
+    "accepted_geography": 875,
+    "accepted_primary_care": 467,
+    "accepted_acute_hospital": 98,
+    "accepted_specialty": 310,
+    "held_or_unmatched": 328,
+    "acceptance_percent": 72.73
+  },
+  {
+    "state": "MN",
+    "queued_records": 583,
+    "accepted_geography": 397,
+    "accepted_primary_care": 146,
+    "accepted_acute_hospital": 86,
+    "accepted_specialty": 165,
+    "held_or_unmatched": 186,
+    "acceptance_percent": 68.1
+  },
+  {
+    "state": "MO",
+    "queued_records": 1122,
+    "accepted_geography": 774,
+    "accepted_primary_care": 512,
+    "accepted_acute_hospital": 54,
+    "accepted_specialty": 208,
+    "held_or_unmatched": 348,
+    "acceptance_percent": 68.98
+  },
+  {
+    "state": "MS",
+    "queued_records": 867,
+    "accepted_geography": 556,
+    "accepted_primary_care": 372,
+    "accepted_acute_hospital": 61,
+    "accepted_specialty": 123,
+    "held_or_unmatched": 311,
+    "acceptance_percent": 64.13
+  },
+  {
+    "state": "MT",
+    "queued_records": 285,
+    "accepted_geography": 204,
+    "accepted_primary_care": 132,
+    "accepted_acute_hospital": 37,
+    "accepted_specialty": 35,
+    "held_or_unmatched": 81,
+    "acceptance_percent": 71.58
+  },
+  {
+    "state": "NC",
+    "queued_records": 1324,
+    "accepted_geography": 1028,
+    "accepted_primary_care": 630,
+    "accepted_acute_hospital": 65,
+    "accepted_specialty": 333,
+    "held_or_unmatched": 296,
+    "acceptance_percent": 77.64
+  },
+  {
+    "state": "ND",
+    "queued_records": 164,
+    "accepted_geography": 111,
+    "accepted_primary_care": 59,
+    "accepted_acute_hospital": 26,
+    "accepted_specialty": 26,
+    "held_or_unmatched": 53,
+    "acceptance_percent": 67.68
+  },
+  {
+    "state": "NE",
+    "queued_records": 354,
+    "accepted_geography": 279,
+    "accepted_primary_care": 146,
+    "accepted_acute_hospital": 48,
+    "accepted_specialty": 85,
+    "held_or_unmatched": 75,
+    "acceptance_percent": 78.81
+  },
+  {
+    "state": "NH",
+    "queued_records": 168,
+    "accepted_geography": 138,
+    "accepted_primary_care": 76,
+    "accepted_acute_hospital": 23,
+    "accepted_specialty": 39,
+    "held_or_unmatched": 30,
+    "acceptance_percent": 82.14
+  },
+  {
+    "state": "NJ",
+    "queued_records": 742,
+    "accepted_geography": 517,
+    "accepted_primary_care": 146,
+    "accepted_acute_hospital": 42,
+    "accepted_specialty": 329,
+    "held_or_unmatched": 225,
+    "acceptance_percent": 69.68
+  },
+  {
+    "state": "NM",
+    "queued_records": 371,
+    "accepted_geography": 271,
+    "accepted_primary_care": 182,
+    "accepted_acute_hospital": 28,
+    "accepted_specialty": 61,
+    "held_or_unmatched": 100,
+    "acceptance_percent": 73.05
+  },
+  {
+    "state": "NV",
+    "queued_records": 314,
+    "accepted_geography": 253,
+    "accepted_primary_care": 86,
+    "accepted_acute_hospital": 25,
+    "accepted_specialty": 142,
+    "held_or_unmatched": 61,
+    "acceptance_percent": 80.57
+  },
+  {
+    "state": "NY",
+    "queued_records": 1635,
+    "accepted_geography": 1394,
+    "accepted_primary_care": 800,
+    "accepted_acute_hospital": 117,
+    "accepted_specialty": 477,
+    "held_or_unmatched": 241,
+    "acceptance_percent": 85.26
+  },
+  {
+    "state": "OH",
+    "queued_records": 1534,
+    "accepted_geography": 1207,
+    "accepted_primary_care": 619,
+    "accepted_acute_hospital": 116,
+    "accepted_specialty": 472,
+    "held_or_unmatched": 327,
+    "acceptance_percent": 78.68
+  },
+  {
+    "state": "OK",
+    "queued_records": 699,
+    "accepted_geography": 452,
+    "accepted_primary_care": 281,
+    "accepted_acute_hospital": 62,
+    "accepted_specialty": 109,
+    "held_or_unmatched": 247,
+    "acceptance_percent": 64.66
+  },
+  {
+    "state": "OR",
+    "queued_records": 631,
+    "accepted_geography": 539,
+    "accepted_primary_care": 347,
+    "accepted_acute_hospital": 51,
+    "accepted_specialty": 141,
+    "held_or_unmatched": 92,
+    "acceptance_percent": 85.42
+  },
+  {
+    "state": "PA",
+    "queued_records": 1569,
+    "accepted_geography": 1264,
+    "accepted_primary_care": 634,
+    "accepted_acute_hospital": 107,
+    "accepted_specialty": 523,
+    "held_or_unmatched": 305,
+    "acceptance_percent": 80.56
+  },
+  {
+    "state": "RI",
+    "queued_records": 119,
+    "accepted_geography": 104,
+    "accepted_primary_care": 66,
+    "accepted_acute_hospital": 10,
+    "accepted_specialty": 28,
+    "held_or_unmatched": 15,
+    "acceptance_percent": 87.39
+  },
+  {
+    "state": "SC",
+    "queued_records": 772,
+    "accepted_geography": 577,
+    "accepted_primary_care": 342,
+    "accepted_acute_hospital": 34,
+    "accepted_specialty": 201,
+    "held_or_unmatched": 195,
+    "acceptance_percent": 74.74
+  },
+  {
+    "state": "SD",
+    "queued_records": 167,
+    "accepted_geography": 112,
+    "accepted_primary_care": 63,
+    "accepted_acute_hospital": 23,
+    "accepted_specialty": 26,
+    "held_or_unmatched": 55,
+    "acceptance_percent": 67.07
+  },
+  {
+    "state": "TN",
+    "queued_records": 1111,
+    "accepted_geography": 822,
+    "accepted_primary_care": 420,
+    "accepted_acute_hospital": 74,
+    "accepted_specialty": 328,
+    "held_or_unmatched": 289,
+    "acceptance_percent": 73.99
+  },
+  {
+    "state": "TX",
+    "queued_records": 3402,
+    "accepted_geography": 2195,
+    "accepted_primary_care": 980,
+    "accepted_acute_hospital": 213,
+    "accepted_specialty": 1002,
+    "held_or_unmatched": 1207,
+    "acceptance_percent": 64.52
+  },
+  {
+    "state": "UT",
+    "queued_records": 272,
+    "accepted_geography": 166,
+    "accepted_primary_care": 68,
+    "accepted_acute_hospital": 21,
+    "accepted_specialty": 77,
+    "held_or_unmatched": 106,
+    "acceptance_percent": 61.03
+  },
+  {
+    "state": "VA",
+    "queued_records": 787,
+    "accepted_geography": 623,
+    "accepted_primary_care": 272,
+    "accepted_acute_hospital": 57,
+    "accepted_specialty": 294,
+    "held_or_unmatched": 164,
+    "acceptance_percent": 79.16
+  },
+  {
+    "state": "VT",
+    "queued_records": 118,
+    "accepted_geography": 108,
+    "accepted_primary_care": 86,
+    "accepted_acute_hospital": 11,
+    "accepted_specialty": 11,
+    "held_or_unmatched": 10,
+    "acceptance_percent": 91.53
+  },
+  {
+    "state": "WA",
+    "queued_records": 974,
+    "accepted_geography": 764,
+    "accepted_primary_care": 495,
+    "accepted_acute_hospital": 58,
+    "accepted_specialty": 211,
+    "held_or_unmatched": 210,
+    "acceptance_percent": 78.44
+  },
+  {
+    "state": "WI",
+    "queued_records": 697,
+    "accepted_geography": 569,
+    "accepted_primary_care": 249,
+    "accepted_acute_hospital": 97,
+    "accepted_specialty": 223,
+    "held_or_unmatched": 128,
+    "acceptance_percent": 81.64
+  },
+  {
+    "state": "WV",
+    "queued_records": 602,
+    "accepted_geography": 457,
+    "accepted_primary_care": 388,
+    "accepted_acute_hospital": 32,
+    "accepted_specialty": 37,
+    "held_or_unmatched": 145,
+    "acceptance_percent": 75.91
+  },
+  {
+    "state": "WY",
+    "queued_records": 129,
+    "accepted_geography": 81,
+    "accepted_primary_care": 43,
+    "accepted_acute_hospital": 16,
+    "accepted_specialty": 22,
+    "held_or_unmatched": 48,
+    "acceptance_percent": 62.79
+  }
+]

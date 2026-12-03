@@ -1,0 +1,49 @@
+{
+  "status": "Public research pilot; source-limited and not operationally validated",
+  "hfi_source_sha256": "f3900182a99d507ab52abd0d9d0f1ba5c7c9f53b70a0e508dd43c1acec49a5b0",
+  "hfi_values_changed": false,
+  "mapped_tract_reference_records": 84415,
+  "scored_hfi_tracts": 83344,
+  "high_hfi_threshold_q75": 0.6823479275000001,
+  "scenarios": {
+    "broad": {
+      "locations": 2142,
+      "median_nearest_km_scored_tracts": 7.961409792967289,
+      "high_hfi_over_2km": 20441,
+      "high_hfi_over_10km": 15568,
+      "high_hfi_over_25km": 8082
+    },
+    "branch": {
+      "locations": 1635,
+      "median_nearest_km_scored_tracts": 9.746589766437545,
+      "high_hfi_over_2km": 20486,
+      "high_hfi_over_10km": 16133,
+      "high_hfi_over_25km": 10266
+    },
+    "facility": {
+      "locations": 1930,
+      "median_nearest_km_scored_tracts": 8.548934081870286,
+      "high_hfi_over_2km": 20486,
+      "high_hfi_over_10km": 15940,
+      "high_hfi_over_25km": 8420
+    }
+  },
+  "coordinate_source_sensitivity": {
+    "median_absolute_nearest_distance_change_km": 0.03190596035577631,
+    "maximum_absolute_nearest_distance_change_km": 4.976585304333966,
+    "high_hfi_10km_screen_membership_changes": 65,
+    "purpose": "Sensitivity only. Exact Census-address points substitute where available; others retain source/NYC points. No claim either coordinate source is ground truth."
+  },
+  "default_screen_distance_km": 10,
+  "screen_rule": "HFI at/above fixed national 75th percentile and distance to nearest mapped YMCA candidate over selected 2/5/10/25 km threshold. Thresholds exploratory; not validated service standards.",
+  "inventory": "ymca_inventory_audit.json",
+  "coordinate_audit": "ymca_coordinate_audit.json",
+  "camps_included_in_proximity": false,
+  "PR_included_in_national_proximity": false,
+  "private_contacts_members_or_revenue_included": false,
+  "causal_effect_estimated": false,
+  "network_accessibility_computed": false,
+  "publication_authorized_by_project_owner": true,
+  "third_party_open_data_license_asserted": false,
+  "source_owner_redistribution_clearance_documented": false
+}

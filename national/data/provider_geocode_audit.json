@@ -1,0 +1,135 @@
+{
+  "status": "geographically assigned candidates only; provider completeness, campus reconciliation and capacity-weight specification not certified",
+  "queue_records": 44908,
+  "processed_records": 44908,
+  "accepted_geography_records": 33992,
+  "quality_status_counts": {
+    "exact_address_range_geocode": 22410,
+    "held_non_exact_address_match": 7008,
+    "census_no_match": 3648,
+    "census_tie": 260,
+    "published_coordinate_tract_lookup": 11582
+  },
+  "accepted_by_source": {
+    "iqies": 18167,
+    "qies": 4243,
+    "hrsa": 11582
+  },
+  "accepted_by_category": {
+    "dialysis": 5040,
+    "rural_health_clinic": 3406,
+    "outpatient_physical_speech_therapy": 1077,
+    "ambulatory_surgery": 4638,
+    "comprehensive_outpatient_rehab": 81,
+    "community_mental_health": 81,
+    "fqhc": 14719,
+    "rehabilitation_hospital": 294,
+    "transplant_hospital": 135,
+    "short_term_hospital": 2126,
+    "long_term_hospital": 210,
+    "psychiatric_hospital": 460,
+    "critical_access_hospital": 912,
+    "childrens_hospital": 68,
+    "rural_emergency_hospital": 36,
+    "medicaid_childrens_psychiatric": 1,
+    "medicaid_psychiatric": 1,
+    "fqhc_look_alike": 707
+  },
+  "accepted_by_stratum": {
+    "specialty": 12086,
+    "primary_care": 18832,
+    "acute_hospital": 3074
+  },
+  "accepted_primary_or_acute_records": 21906,
+  "accepted_with_reported_hours": 11582,
+  "accepted_source_county_disagreement": 604,
+  "accepted_in_zero_or_missing_population_tract": 38,
+  "distinct_assigned_tracts": 18931,
+  "benchmark": "Public_AR_Current (4); snapshot 3 December 2026",
+  "geography_vintage": "ACS2024_Current (424)",
+  "queue_sha256": "eba9a467d50fcd75eef0165775840d52a0310d679a5c2666dd4dd53d7950eb78",
+  "staged_registry_sha256": "58cff5da7eba97621bd072fc0c536ef91da09ccb99ca85435839de3f3fae22fe",
+  "lookup_manifests": [
+    {
+      "kind": "address",
+      "name": "address_00",
+      "input": "address_00_input.csv",
+      "output": "address_00_result.csv",
+      "input_rows": 9000,
+      "input_sha256": "95d20d87ea1e534daeade7fbbfbf77b3c4e2ecd596022918e0184094a889b5c3",
+      "output_sha256": "17c5227b0140a95972f3e104402e652c5547a09f00e528433235e4b10a935f70",
+      "output_rows": 9000,
+      "benchmark": "Public_AR_Current (4)",
+      "geography_vintage": "ACS2024_Current (424)"
+    },
+    {
+      "kind": "address",
+      "name": "address_01",
+      "input": "address_01_input.csv",
+      "output": "address_01_result.csv",
+      "input_rows": 9000,
+      "input_sha256": "6a0340705603c2ab122dd8c899d1e7252346384f456971c3963e9cd3627724ad",
+      "output_sha256": "46d58fdd67c7a9b4b8ff8a48d26b3becef59dd8ac086f0f80e55ed284ffb99fa",
+      "output_rows": 9000,
+      "benchmark": "Public_AR_Current (4)",
+      "geography_vintage": "ACS2024_Current (424)"
+    },
+    {
+      "kind": "address",
+      "name": "address_02",
+      "input": "address_02_input.csv",
+      "output": "address_02_result.csv",
+      "input_rows": 9000,
+      "input_sha256": "ecd50f7e43420de0fa91dc9814d37e6fc56582225b8fc97aeb4c207b24aec6b9",
+      "output_sha256": "0a2cac24f7404705dc8b83d0943e586567836bdedaa7e5839af9451921705d6d",
+      "output_rows": 9000,
+      "benchmark": "Public_AR_Current (4)",
+      "geography_vintage": "ACS2024_Current (424)"
+    },
+    {
+      "kind": "address",
+      "name": "address_03",
+      "input": "address_03_input.csv",
+      "output": "address_03_result.csv",
+      "input_rows": 6326,
+      "input_sha256": "ab21a0ab6d44b8b9140f0b564c4e10297fe03020866998bd103c230c846e9448",
+      "output_sha256": "9a9ce46dcbdaa7a141a0cb79c6b245e7d5caecc8aaabaf7d0850f29995fdb1bf",
+      "output_rows": 6326,
+      "benchmark": "Public_AR_Current (4)",
+      "geography_vintage": "ACS2024_Current (424)"
+    },
+    {
+      "kind": "coordinate",
+      "name": "coordinate_00",
+      "input": "coordinate_00_input.csv",
+      "output": "coordinate_00_result.csv",
+      "input_rows": 9000,
+      "input_sha256": "878c5333d036784496a7a73f142c9528e6de98ff381cc3a8e345ef62fc7df39c",
+      "output_sha256": "000bf90b5e894f6a3acea88186e9b6f5bb9319f910fc1b3beb7c3cd56d9209ac",
+      "output_rows": 9000,
+      "benchmark": "Public_AR_Current (4)",
+      "geography_vintage": "ACS2024_Current (424)"
+    },
+    {
+      "kind": "coordinate",
+      "name": "coordinate_01",
+      "input": "coordinate_01_input.csv",
+      "output": "coordinate_01_result.csv",
+      "input_rows": 2582,
+      "input_sha256": "946a60f64637343f22344c3e57a2f721060505915370b23798801b7512b0eefa",
+      "output_sha256": "5db3cfe8055410d600db28b35752e9a577e23e8eff19a540793a3c5e7ebec4fe",
+      "output_rows": 2582,
+      "benchmark": "Public_AR_Current (4)",
+      "geography_vintage": "ACS2024_Current (424)"
+    }
+  ],
+  "cautions": [
+    "Exact Census address matching uses address-range interpolation, not a certified facility entrance.",
+    "HRSA coordinate lookup assigns geography to the published point; it does not independently verify the point.",
+    "No-match, tie, non-exact and cross-state results are held, not treated as absence of healthcare.",
+    "State acceptance rates describe this lookup queue, not completeness of healthcare coverage.",
+    "Source county disagreements are flagged; source county coding and snapshots may differ.",
+    "Accepted CMS addresses remain certified-entity addresses rather than an exhaustive campus inventory.",
+    "No unknown CMS hours or capacity weights are imputed. No national HFI score is released."
+  ]
+}

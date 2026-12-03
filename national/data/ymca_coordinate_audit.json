@@ -1,0 +1,19 @@
+{
+  "records_compared": 2118,
+  "match_status": {
+    "Match": 1862,
+    "Tie": 18,
+    "No_Match": 238
+  },
+  "exact_matches_compared": 1574,
+  "median_source_vs_exact_census_km": 0.09603141989686995,
+  "over_100m_exact_comparisons": 758,
+  "over_1km_exact_comparisons": 14,
+  "gross_discrepancy_holds_over_25km": 0,
+  "maximum_source_vs_exact_census_km": 4.991594447920034,
+  "coordinate_rule": "Source points retained. Exact Census address matches more than 25 km away trigger a conservative hold, not automatic replacement; threshold is an exploratory gross-error screen. Census address-range interpolation is not entrance ground truth.",
+  "nyc_rule": "Reviewed public directory points retained for 24 NYC sites; no new national geocoding overwrite applied.",
+  "geocoder_benchmark": "Public_AR_Current (4)",
+  "geography_vintage": "ACS2024_Current (424)",
+  "source_coordinates_silently_overwritten": false
+}

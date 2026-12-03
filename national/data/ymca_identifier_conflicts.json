@@ -1,0 +1,14 @@
+[
+  {
+    "association_number": "3381",
+    "branch_number": "3397",
+    "objectids": [
+      2680,
+      2709
+    ],
+    "differing_fields": [
+      "USER_Branch_Zip"
+    ],
+    "handling": "Source rows preserved; co-located identical street address counted once in working location grouping."
+  }
+]

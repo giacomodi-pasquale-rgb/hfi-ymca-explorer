@@ -127,3 +127,8 @@ python3 scripts/check.py
 For a fresh setup, the committed district audit/summary allow `build.py` to run before the spatial dependencies are installed. To regenerate the spatial audit, install `scripts/requirements-spatial.txt` in an isolated environment. Sources and thresholds are recorded; manually verify cited findings against the original report before updating their values. Gallup is not queried by any build script.
 
 Additional public files: `data/ny11_tract_overlap.csv` (all supplied HFI tract classifications), `data/district11_summary.json` (descriptive geographic summaries), and `data/district11_sources.json` (source and uncertainty notes). The profile includes a print option for a meeting brief. Only NY-11 has a contextual profile in this release; no estimates are fabricated for other districts.
+
+
+## National research pilot — 3 December 2026
+
+Added [`national/`](national/) as a separately labeled public HFI v2–YMCA research pilot. The original NYC data and scores are unchanged. The national view preserves source-use notes, unverified site classifications, provider gaps, geocoding sensitivities and the lack of clinical/causal validation. See its methods and `national/README.md` before interpreting the results.
